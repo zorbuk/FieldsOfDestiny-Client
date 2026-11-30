@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-11-30T17:44:12.6423863Z",
-    "message":  "v48. Bank, Calendary, Macros, GCD Rework, Mail System, Action Camera, Seasonal Time, Other QoL",
+    "date":  "2026-11-30T23:02:24.1856419Z",
+    "message":  "v48. Recount, QoL",
     "config":  [
                    "servidor.json"
                ],
@@ -473,14 +473,14 @@
                      },
                      {
                          "path":  "paquetes/ui.rar",
-                         "size":  1151653,
-                         "sha256":  "654346E1563FDAEDEBB63F38A22943213771740E17166115AA1F95B2D210B20C",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-654346e1563f.rar"
+                         "size":  1152991,
+                         "sha256":  "172E14AA53BA24287857EA4C408CA8F56CBA3AB5EE8224B677085A73DF081ED2",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-172e14aa53ba.rar"
                      }
                  ],
     "apk":  {
                 "path":  "FieldsOfDestiny.apk",
-                "size":  16461224,
-                "sha256":  "AFB15239369A185D159391532A6BE534A6C05A62D48DB85C7BB9208656727734"
+                "size":  16575912,
+                "sha256":  "9D8DE265807A988CF9025CB9B05BB08FAA635FF31E2D55936B743E7D1FC96829"
             }
 }
