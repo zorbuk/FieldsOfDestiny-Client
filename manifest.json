@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-11-30T17:42:07.8115930Z",
-    "message":  "v48. Bank, Calendary, Macros, GCD Rework, Mail System, Action Camera, Seasonal Time, Other QoL",
+    "date":  "2026-11-30T23:00:58.4739786Z",
+    "message":  "v48. Recount, QoL",
     "config":  [
                    "servidor.json"
                ],
@@ -13,8 +13,8 @@
                   },
                   {
                       "path":  "FieldsOfDestiny.Client",
-                      "size":  39482319,
-                      "sha256":  "D222A3F3C2F726D3EDEEEC137A06CB9512A6E94750296277407494B8B644D63D"
+                      "size":  39512595,
+                      "sha256":  "DDD9EBD9350EBFA64D41703A3304BB40CDC9B078F912A6F98D81C76DDD4BE2A7"
                   },
                   {
                       "path":  "jugar.sh",
@@ -582,9 +582,9 @@
                      },
                      {
                          "path":  "paquetes/ui.rar",
-                         "size":  1151653,
-                         "sha256":  "654346E1563FDAEDEBB63F38A22943213771740E17166115AA1F95B2D210B20C",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-654346e1563f.rar"
+                         "size":  1152991,
+                         "sha256":  "172E14AA53BA24287857EA4C408CA8F56CBA3AB5EE8224B677085A73DF081ED2",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-172e14aa53ba.rar"
                      }
                  ]
 }
