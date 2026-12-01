@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-11-30T23:00:58.4739786Z",
-    "message":  "v48. Recount, QoL",
+    "date":  "2026-12-01T22:25:59.5765198Z",
+    "message":  "v48. QoL, Mounts, Player Merchant Mode, Friend Invite System, Some Stats Rework, +Qol",
     "config":  [
                    "servidor.json"
                ],
@@ -13,8 +13,8 @@
                   },
                   {
                       "path":  "FieldsOfDestiny.Client",
-                      "size":  39512595,
-                      "sha256":  "DDD9EBD9350EBFA64D41703A3304BB40CDC9B078F912A6F98D81C76DDD4BE2A7"
+                      "size":  39557728,
+                      "sha256":  "1AFA7CF2B4F6904C02EDC78E4447C1578C1016A1306D8D8FAA24C52F250D8A97"
                   },
                   {
                       "path":  "jugar.sh",
@@ -168,9 +168,9 @@
                      },
                      {
                          "path":  "paquetes/character-1.rar",
-                         "size":  8713243,
-                         "sha256":  "17AC613C6802E19C361A4709B188286BCF31FA23009C0932AB471449913007A5",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-1-17ac613c6802.rar"
+                         "size":  8837677,
+                         "sha256":  "22AAA2ACAED496F712A5BF15AEDEBB6D4EA474187B677C58FBA276B2DFEB9ECE",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-1-22aaa2acaed4.rar"
                      },
                      {
                          "path":  "paquetes/character-10.rar",
@@ -180,15 +180,15 @@
                      },
                      {
                          "path":  "paquetes/character-11.rar",
-                         "size":  13399223,
-                         "sha256":  "316B8BBF492D81E61B2BC72CD47B49D29C1DBAB8AF71A3F8EB053F6C7690C6C0",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-11-316b8bbf492d.rar"
+                         "size":  13522158,
+                         "sha256":  "33658EA2CF5B3B046344CBC2FBF0C7D1FA6BB8D9C4E5B5A905C133541559D2B3",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-11-33658ea2cf5b.rar"
                      },
                      {
                          "path":  "paquetes/character-12.rar",
-                         "size":  12599541,
-                         "sha256":  "532526153AB69883F9C8DA726FB6B3A7B7C73ECC7AD22A76B295FECED4E78320",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-12-532526153ab6.rar"
+                         "size":  13333310,
+                         "sha256":  "70480476071A88D0BCA7F5FEA15F87CF2DFD64BF07C2A155E08D6519E3B15707",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-12-70480476071a.rar"
                      },
                      {
                          "path":  "paquetes/character-13.rar",
@@ -198,9 +198,9 @@
                      },
                      {
                          "path":  "paquetes/character-14.rar",
-                         "size":  14539837,
-                         "sha256":  "4C30619E8B2FC28E6655BCBADF94F4E4BC245552D2542E46D5F44BA715FB116C",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-14-4c30619e8b2f.rar"
+                         "size":  14639959,
+                         "sha256":  "5D0A03BD302FAFAAF50F1E3C3F12F10242B539FE15ECCF02F366296E995EFF3E",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-14-5d0a03bd302f.rar"
                      },
                      {
                          "path":  "paquetes/character-15.rar",
@@ -234,9 +234,9 @@
                      },
                      {
                          "path":  "paquetes/character-2.rar",
-                         "size":  15859598,
-                         "sha256":  "20E1CA4CB63EC1F2B218CE94236DA2AB3B6C8E30A7899B25AAC7B9F08E360FFA",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-2-20e1ca4cb63e.rar"
+                         "size":  16252745,
+                         "sha256":  "74BF3607D1EDF1E3E7BF99168C77390C87583A97FAB395E6EF74F770BF2ACD85",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-2-74bf3607d1ed.rar"
                      },
                      {
                          "path":  "paquetes/character-20.rar",
@@ -270,21 +270,21 @@
                      },
                      {
                          "path":  "paquetes/character-25.rar",
-                         "size":  15606417,
-                         "sha256":  "82760803DA4E8EFF5A98F480731BC0E6CD6D7C9039A963C82FCD63FE226331B5",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-25-82760803da4e.rar"
+                         "size":  15996389,
+                         "sha256":  "5B90A4735696D6073340798C6355470B3A59E042D01B11028D7227A467EA6FF0",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-25-5b90a4735696.rar"
                      },
                      {
                          "path":  "paquetes/character-26.rar",
-                         "size":  13768886,
-                         "sha256":  "8A5D43559AAE409AED2FC2FDF974B2ACE926240E3D70BEA3012CF5A1E086D62D",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-26-8a5d43559aae.rar"
+                         "size":  13924389,
+                         "sha256":  "B13356FBD05BCC6B6DC2430093701571565281B8CD8244AEACAB1D9275306E44",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-26-b13356fbd05b.rar"
                      },
                      {
                          "path":  "paquetes/character-27.rar",
-                         "size":  10285111,
-                         "sha256":  "D5A3738A5077E493CDCEDEC15F35E50AEC5295DDD1F2ABE2D3DB3D58E53744AA",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-27-d5a3738a5077.rar"
+                         "size":  10666765,
+                         "sha256":  "A6DCAA0048797341322A60F9A2E9C249CB14563E464B8CBF5C4C492B8FEBCA2D",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-27-a6dcaa004879.rar"
                      },
                      {
                          "path":  "paquetes/character-28.rar",
@@ -330,9 +330,9 @@
                      },
                      {
                          "path":  "paquetes/character-8.rar",
-                         "size":  12022488,
-                         "sha256":  "989631C3F48CCDEF8B771F71A48E7A8A41BA07065AE9D00502220D5E2D3A9119",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-8-989631c3f48c.rar"
+                         "size":  12402173,
+                         "sha256":  "514DEE92CEB1CCDA57C57F32920F68D5CF5AFA069F1567E5C814B57124F6D408",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/character-8-514dee92ceb1.rar"
                      },
                      {
                          "path":  "paquetes/character-9.rar",
@@ -456,9 +456,9 @@
                      },
                      {
                          "path":  "paquetes/items.rar",
-                         "size":  2690527,
-                         "sha256":  "81770E666355AA528FE8371917F05DBDE63B22ED7B2B84A95FE07897431B251E",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/items-81770e666355.rar"
+                         "size":  2717333,
+                         "sha256":  "EAD9058BAD99296772DC0AB42A88C239CB49D3E9BDCB7BB352A43E8040434D0B",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/items-ead9058bad99.rar"
                      },
                      {
                          "path":  "paquetes/legal.rar",
@@ -501,6 +501,12 @@
                          "size":  3105399,
                          "sha256":  "7A7A634D30067B9D79943EE07A263401D30EB8839A9FB0EEC6F8211E4D1D9D51",
                          "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/models-5-7a7a634d3006.rar"
+                     },
+                     {
+                         "path":  "paquetes/mounts.rar",
+                         "size":  4513309,
+                         "sha256":  "64C1A881EEE62135D642F51CDB05B8BDDC4221610ABE9372101A78192A260337",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/mounts-64c1a881eee6.rar"
                      },
                      {
                          "path":  "paquetes/npcs.rar",
@@ -558,21 +564,27 @@
                      },
                      {
                          "path":  "paquetes/spells-2.rar",
-                         "size":  9850147,
-                         "sha256":  "B3AD17B318156A99D7B5B4269286C8290FA9301DA63F73645FF52CD6AEB1A20B",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/spells-2-b3ad17b31815.rar"
+                         "size":  9870961,
+                         "sha256":  "F68877D1DBE6EE0C2623B2F9645399DE4B8880B2AB34B4F2CDA8320289C095A1",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/spells-2-f68877d1dbe6.rar"
                      },
                      {
                          "path":  "paquetes/spells-3.rar",
-                         "size":  9418486,
-                         "sha256":  "82740EB75F519CE2E72D654A97465F97C63DC15E09D7E1A1C4E58F2A969EAD01",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/spells-3-82740eb75f51.rar"
+                         "size":  9469167,
+                         "sha256":  "E7FD27C6B8E9BB9AD9B5D39F899AD5837EDF26CB3B628122D5B25476F603D281",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/spells-3-e7fd27c6b8e9.rar"
                      },
                      {
                          "path":  "paquetes/spells-4.rar",
                          "size":  9300799,
                          "sha256":  "42F9715F726CF64BAE661FFAC411C3D3040BED48724EBF134023C706A593C178",
                          "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/spells-4-42f9715f726c.rar"
+                     },
+                     {
+                         "path":  "paquetes/stalls.rar",
+                         "size":  203868,
+                         "sha256":  "5A92858F1A36FBA4E8F5CEFB5D62A68064C3344F48CCC7F59B79FE79B7115838",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/stalls-5a92858f1a36.rar"
                      },
                      {
                          "path":  "paquetes/terrain.rar",
@@ -582,9 +594,9 @@
                      },
                      {
                          "path":  "paquetes/ui.rar",
-                         "size":  1152991,
-                         "sha256":  "172E14AA53BA24287857EA4C408CA8F56CBA3AB5EE8224B677085A73DF081ED2",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-172e14aa53ba.rar"
+                         "size":  1294878,
+                         "sha256":  "7364D16DCA75A07A0F4E231AB548602FE5F9A03770620C6068710C292EA7F846",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-7364d16dca75.rar"
                      }
                  ]
 }
