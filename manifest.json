@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-02T11:46:30.8932250Z",
-    "message":  "v48. Fix Low Level Experience Carry",
+    "date":  "2026-12-02T16:23:42.8418748Z",
+    "message":  "v48. Fix Veil Stone Decorations",
     "config":  [
                    "servidor.json"
                ],
@@ -493,6 +493,6 @@
     "apk":  {
                 "path":  "FieldsOfDestiny.apk",
                 "size":  16752040,
-                "sha256":  "12FC6245CBA23DA4A87A6D9CF6C0ED8AFA489E93FE176F2E562762F5C603CD33"
+                "sha256":  "009BE39F234A7EE0D6C3AD0259EFCDB43E79307E72333309BE790C730F200414"
             }
 }
