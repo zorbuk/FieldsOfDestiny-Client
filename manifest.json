@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-01T22:25:59.5765198Z",
-    "message":  "v48. QoL, Mounts, Player Merchant Mode, Friend Invite System, Some Stats Rework, +Qol",
+    "date":  "2026-12-02T11:37:41.8086060Z",
+    "message":  "v48. Mobile QoL, Mounts Icon On Pc Version",
     "config":  [
                    "servidor.json"
                ],
@@ -13,8 +13,8 @@
                   },
                   {
                       "path":  "FieldsOfDestiny.Client",
-                      "size":  39557728,
-                      "sha256":  "1AFA7CF2B4F6904C02EDC78E4447C1578C1016A1306D8D8FAA24C52F250D8A97"
+                      "size":  39558905,
+                      "sha256":  "DB5BCF636EB3B4F0EA2B47D3B2BE260301E1905D9EC8A73A65FD57CB5D69D3A5"
                   },
                   {
                       "path":  "jugar.sh",
@@ -594,9 +594,9 @@
                      },
                      {
                          "path":  "paquetes/ui.rar",
-                         "size":  1294878,
-                         "sha256":  "7364D16DCA75A07A0F4E231AB548602FE5F9A03770620C6068710C292EA7F846",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-7364d16dca75.rar"
+                         "size":  1298911,
+                         "sha256":  "18E4EA96228954BFA55C07F0B73F54789DAEE719FA4E0F6C0AFD9FFDDF69B1CD",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-18e4ea962289.rar"
                      }
                  ]
 }
