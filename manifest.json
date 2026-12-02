@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-02T11:37:41.8086060Z",
-    "message":  "v48. Mobile QoL, Mounts Icon On Pc Version",
+    "date":  "2026-12-02T11:45:35.7059503Z",
+    "message":  "v48. Fix Low Level Experience Carry",
     "config":  [
                    "servidor.json"
                ],
