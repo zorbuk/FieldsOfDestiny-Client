@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-02T11:39:35.3821076Z",
-    "message":  "v48. Mobile QoL, Mounts Icon On Pc Version",
+    "date":  "2026-12-02T11:46:30.8932250Z",
+    "message":  "v48. Fix Low Level Experience Carry",
     "config":  [
                    "servidor.json"
                ],
@@ -493,6 +493,6 @@
     "apk":  {
                 "path":  "FieldsOfDestiny.apk",
                 "size":  16752040,
-                "sha256":  "286789AE5813208CB87B4C1D434A476BFE023FD26200A4A193684A6C2EC0B92B"
+                "sha256":  "12FC6245CBA23DA4A87A6D9CF6C0ED8AFA489E93FE176F2E562762F5C603CD33"
             }
 }
