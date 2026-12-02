@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-01T23:04:08.2852126Z",
-    "message":  "v48. Rebuild",
+    "date":  "2026-12-02T11:39:35.3821076Z",
+    "message":  "v48. Mobile QoL, Mounts Icon On Pc Version",
     "config":  [
                    "servidor.json"
                ],
@@ -485,14 +485,14 @@
                      },
                      {
                          "path":  "paquetes/ui.rar",
-                         "size":  1294878,
-                         "sha256":  "7364D16DCA75A07A0F4E231AB548602FE5F9A03770620C6068710C292EA7F846",
-                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-7364d16dca75.rar"
+                         "size":  1298911,
+                         "sha256":  "18E4EA96228954BFA55C07F0B73F54789DAEE719FA4E0F6C0AFD9FFDDF69B1CD",
+                         "url":  "https://github.com/zorbuk/FieldsOfDestiny-Client/releases/download/paquetes/ui-18e4ea962289.rar"
                      }
                  ],
     "apk":  {
                 "path":  "FieldsOfDestiny.apk",
-                "size":  16747944,
-                "sha256":  "FC352DEA8DE42FFF5956B79907AA54EE69890E85240B6FA650AD4776167293A4"
+                "size":  16752040,
+                "sha256":  "286789AE5813208CB87B4C1D434A476BFE023FD26200A4A193684A6C2EC0B92B"
             }
 }
