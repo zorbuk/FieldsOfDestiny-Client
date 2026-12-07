@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-02T16:22:04.2056459Z",
-    "message":  "v48. Fix Veil Stone Decorations",
+    "date":  "2026-12-07T10:46:36.1340542Z",
+    "message":  "v48. Bug Fix \u0026 QoL",
     "config":  [
                    "servidor.json"
                ],
@@ -13,8 +13,8 @@
                   },
                   {
                       "path":  "FieldsOfDestiny.Client",
-                      "size":  39558905,
-                      "sha256":  "DB5BCF636EB3B4F0EA2B47D3B2BE260301E1905D9EC8A73A65FD57CB5D69D3A5"
+                      "size":  39559766,
+                      "sha256":  "DFD86BF1F03F28732D9FAA0C8994381C5756ACAB0E002C4C6A897B7AD4CC1293"
                   },
                   {
                       "path":  "jugar.sh",
