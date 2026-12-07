@@ -1,7 +1,7 @@
 {
     "protocol":  48,
-    "date":  "2026-12-02T16:23:42.8418748Z",
-    "message":  "v48. Fix Veil Stone Decorations",
+    "date":  "2026-12-07T10:48:14.0547761Z",
+    "message":  "v48. Bug Fix \u0026 QoL",
     "config":  [
                    "servidor.json"
                ],
@@ -493,6 +493,6 @@
     "apk":  {
                 "path":  "FieldsOfDestiny.apk",
                 "size":  16752040,
-                "sha256":  "009BE39F234A7EE0D6C3AD0259EFCDB43E79307E72333309BE790C730F200414"
+                "sha256":  "142768F50CB5FEA00D18EB6F21059AE8471ED18D9EC857B6FECEAEE633648321"
             }
 }
